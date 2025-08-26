@@ -3,6 +3,7 @@
         "filename": "lithium.csv",
         "description": "Data of lithium abundances and stellar parameters from  M. L. L. Dantas et al. (2025) doi: 10.1051/0004-6361/202453034",
         "columns": [
+            "CNAME",
             "[Fe/H]",
             "A(Li)",
             "$\\overline{t}_{\\star}$",
